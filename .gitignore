@@ -1,0 +1,10 @@
+﻿﻿# Temp files when building
+[Bb]in
+[Oo]bj
+
+# IDE Settings
+.vscode
+.vs
+.zed
+.idea
+.cursor
